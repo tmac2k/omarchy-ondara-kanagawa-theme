@@ -1,20 +1,20 @@
-# Ondara Kanagawa for Omarchy
+# Ondara Ukiyo for Omarchy
 
-The **Kanagawa** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Kanagawa**
 (dark), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Kanagawa](backgrounds/0-0_5-dusk-wave.jpg)
+![Ondara Ukiyo](backgrounds/0-0_5-dusk-wave.jpg)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-kanagawa-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ukiyo-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-kanagawa
+omarchy theme set ondara-ukiyo
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
